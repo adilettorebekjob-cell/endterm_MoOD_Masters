@@ -1,0 +1,112 @@
+{
+  "metrics": {
+    "CodeT5": {
+      "accuracy": 0.918416447944007,
+      "precision": 0.14722222222222223,
+      "recall": 0.44537815126050423,
+      "macro_f1": 0.5891238117495696,
+      "tp": 53,
+      "tn": 4146,
+      "fp": 307,
+      "fn": 66,
+      "average_precision": 0.1482732475805164,
+      "ms_per_sample": 6.071891077005403
+    },
+    "MLP": {
+      "accuracy": 0.9566929133858267,
+      "precision": 0.1937984496124031,
+      "recall": 0.21008403361344538,
+      "macro_f1": 0.5896778544906011,
+      "tp": 25,
+      "tn": 4349,
+      "fp": 104,
+      "fn": 94,
+      "average_precision": 0.14396625589811557,
+      "ms_per_sample": 6.079856540214544
+    },
+    "Fixed fusion": {
+      "accuracy": 0.9525371828521435,
+      "precision": 0.20833333333333334,
+      "recall": 0.29411764705882354,
+      "macro_f1": 0.6097010219283632,
+      "tp": 35,
+      "tn": 4320,
+      "fp": 133,
+      "fn": 84,
+      "average_precision": 0.15512749506944354,
+      "ms_per_sample": 6.079856540214544
+    },
+    "Adaptive fusion": {
+      "accuracy": 0.9488188976377953,
+      "precision": 0.19895287958115182,
+      "recall": 0.31932773109243695,
+      "macro_f1": 0.6093363617109847,
+      "tp": 38,
+      "tn": 4300,
+      "fp": 153,
+      "fn": 81,
+      "average_precision": 0.14716834288150868,
+      "ms_per_sample": 6.080229746653232
+    }
+  },
+  "adaptation_events": 137,
+  "batches": 286,
+  "fusion_batches": 157,
+  "disagreement_samples": 285,
+  "disagreement_base_correct": 55,
+  "disagreement_mlp_correct": 230,
+  "adaptive_changed_vs_baseline": 207,
+  "adaptive_changed_vs_fixed": 23,
+  "macro_f1_delta_vs_baseline_pp": 2.0212549961415083,
+  "macro_f1_delta_vs_fixed_pp": -0.03646602173784652,
+  "split_counts": {
+    "train": {
+      "rows": 13199,
+      "positive": 396
+    },
+    "valid": {
+      "rows": 5125,
+      "positive": 129
+    },
+    "test": {
+      "rows": 4572,
+      "positive": 119
+    }
+  },
+  "audit": {
+    "train_valid": {
+      "shared_normalized_hashes": 0,
+      "shared_commit_ids": 0
+    },
+    "train_test": {
+      "shared_normalized_hashes": 0,
+      "shared_commit_ids": 0
+    },
+    "valid_test": {
+      "shared_normalized_hashes": 0,
+      "shared_commit_ids": 0
+    }
+  },
+  "baseline_reproduction": {
+    "valid": {
+      "samples": 5125,
+      "max_probability_difference": 2.3283064365386963e-09,
+      "mean_probability_difference": 5.451644339212557e-13,
+      "label_disagreements": 0,
+      "replay_batch_size": 16
+    },
+    "test": {
+      "samples": 4572,
+      "max_probability_difference": 1.341104507446289e-07,
+      "mean_probability_difference": 5.352252985131605e-11,
+      "label_disagreements": 0,
+      "replay_batch_size": 16
+    }
+  },
+  "timing": {
+    "codet5_total_seconds": 27.760686004068702,
+    "cpu_mlp_total_seconds": 0.036418097792193294,
+    "routing_total_seconds": 0.0017062998376786709,
+    "codet5_batch_p95_ms": 100.8090500254184
+  }
+}

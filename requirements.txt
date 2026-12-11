@@ -1,0 +1,6 @@
+torch==2.8.0
+transformers==4.56.2
+numpy==2.2.6
+scikit-learn==1.7.2
+matplotlib==3.10.6
+threadpoolctl==3.6.0
